@@ -32,7 +32,7 @@ android {
 }
 
 dependencies {
-    val filament = "1.51.5"
+    val filament = "1.56.0"
     implementation("com.google.android.filament:filament-android:$filament")
     implementation("com.google.android.filament:gltfio-android:$filament")
     implementation("com.google.android.filament:filament-utils-android:$filament")
